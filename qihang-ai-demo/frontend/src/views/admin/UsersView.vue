@@ -114,7 +114,7 @@ const currentPage = ref(1)
 
 // 静态演示数据
 const users = ref([
-  { id: 1, username: 'demo_student', name: '何家齐', phone: '13800138000', university: '华南理工大学', major: '软件工程', role: 'student', is_verified: true, date_joined: '2026-03-15' },
+  { id: 1, username: 'demo_student', name: '示例学生（虚构）', phone: '13800138000', university: '示例大学（虚构）', major: '软件工程', role: 'student', is_verified: true, date_joined: '2026-03-15' },
   { id: 2, username: 'admin', name: '林嘉明', phone: '13800138001', university: '-', major: '-', role: 'admin', is_verified: true, date_joined: '2026-01-01' },
   { id: 3, username: 'chenyuxin', name: '陈雨欣', phone: '13912568723', university: '北京大学', major: '计算机科学与技术', role: 'student', is_verified: true, date_joined: '2026-03-20' },
   { id: 4, username: 'huangzitao', name: '黄子韬', phone: '13678234591', university: '清华大学', major: '人工智能', role: 'student', is_verified: true, date_joined: '2026-03-22' },
